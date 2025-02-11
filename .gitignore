@@ -1,0 +1,6 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+NHS_EscapeRoom/Build/
+NHS_EscapeRoom/Binaries/
+NHS_EscapeRoom/Intermediate/
+NHS_EscapeRoom/Saved/
